@@ -30,15 +30,15 @@ const CONFIG = {
     { name: "Hair treatments", category: "Treatments", duration: null, price: null }
   ],
   galleryImages: [
-    "https://images.unsplash.com/photo-1604654894610-df63bc536371?auto=format&fit=crop&w=900&q=75",
-    "https://images.unsplash.com/photo-1610992015732-2449b76344bc?auto=format&fit=crop&w=900&q=75",
-    "https://images.unsplash.com/photo-1516975080664-ed2fc6a32937?auto=format&fit=crop&w=900&q=75",
-    "https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?auto=format&fit=crop&w=900&q=75",
-    "https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?auto=format&fit=crop&w=900&q=75",
-    "https://images.unsplash.com/photo-1512496015851-a90fb38ba796?auto=format&fit=crop&w=900&q=75",
-    "https://images.unsplash.com/photo-1600948836101-f9ffda59d250?auto=format&fit=crop&w=900&q=75",
-    "https://images.unsplash.com/photo-1595476108010-b4d1f102b1b1?auto=format&fit=crop&w=900&q=75",
-    "https://images.unsplash.com/photo-1527799820374-dcf8d9d4a388?auto=format&fit=crop&w=900&q=75"
+    "images/hair-01.jpg",
+    "images/hair-02.jpg",
+    "images/hair-03.jpg",
+    "images/hair-04.jpg",
+    "images/hair-05.jpg",
+    "images/hair-06.jpg",
+    "images/hair-07.jpg",
+    "images/hair-08.jpg",
+    "images/hair-09.jpg"
   ],
   aboutText: "[OWNER: Add the salon's real story and details about the service experience.]",
   bookingNotePlaceholder: "Anything you’d like us to know? (optional)",
